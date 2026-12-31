@@ -1,6 +1,6 @@
 # Christian RPG Gamers · Browser games
 
-[**Play the collection**](https://christianrpggamers.github.io/arcade/) · [All downloads](https://github.com/ChristianRPGGamers/ChristianRPGGamers#public-beta-catalog) · [Report an issue](https://github.com/ChristianRPGGamers/ChristianRPGGamers/issues/new)
+[**Play the collection**](https://christianrpggamers.github.io/arcade/) · **[Official Links](https://sites.google.com/view/christianrpggamers/links)** · [All downloads](https://github.com/ChristianRPGGamers/ChristianRPGGamers#public-beta-catalog) · [Report an issue](https://github.com/ChristianRPGGamers/ChristianRPGGamers/issues/new)
 
 Public betas. Open a game for controls, screenshots and offline options. Large games load only when you press Play.
 
