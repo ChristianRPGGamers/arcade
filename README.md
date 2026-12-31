@@ -88,4 +88,11 @@ Thirty families stood outside the gate. Sir Aldren turned the wheel. Years later
 
 The site verifies each browser release against a pinned SHA-256 checksum before publication. Large games load in parts with progress and retry support. Original single-file downloads remain available.
 
+---
+
+**© 2026 Phil · Christian RPG Gamers · The Eternal ♱**  
 *Human-Directed · AI-Assisted Artwork and Development*
+
+Inspiration is encouraged. Original creative contributions are protected where applicable. Community use is welcomed under our [Copyright & Community Use Policy](https://github.com/ChristianRPGGamers/ChristianRPGGamers/blob/main/COPYRIGHT.md).
+
+**Create freely. Give credit honestly. Support generously. Glorify God.**
