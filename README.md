@@ -4,6 +4,8 @@
 
 Public betas. Open a game for controls, screenshots and offline options. Large games load only when you press Play.
 
+> **[Record, stream and share](https://github.com/ChristianRPGGamers/ChristianRPGGamers/blob/main/COPYRIGHT.md#record-stream-and-share)** · You may record, stream, review and monetize your own coverage with credit to Phil of Christian RPG Gamers. Honest criticism is welcome. Please speak in good faith and never share anyone’s private information.
+
 ### [Pathway to Redemption](https://christianrpggamers.github.io/arcade/pathway.html) · Dev 136
 
 [![Pathway to Redemption](pathway.webp)](https://christianrpggamers.github.io/arcade/pathway.html)

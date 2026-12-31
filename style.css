@@ -83,3 +83,7 @@ footer{margin-top:24px}footer div{gap:6px 16px}
  .mixed a:last-child{grid-column:1/-1}
  .gallery:not(.wide,.mixed) a:last-child{grid-column:1/-1;width:calc(50% - 6px);justify-self:center}
 }
+
+.creator{font-size:.96rem;line-height:1.55;max-width:80ch;margin:14px 0 0;border-left:3px solid #b9985b;padding:3px 0 3px 14px;color:#d4dee5}
+.creator a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){.creator{padding-left:11px;font-size:.93rem}.intro{padding-bottom:21px}}
