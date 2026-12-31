@@ -1,0 +1,52 @@
+{
+  "pathway": {
+    "file": "Pathway-to-Redemption-Dev136-The-Voices-of-the-Eternal.html",
+    "sha256": "004add20d1c8ec2c93d51057fd6bd0e90b47ef9cfefcf15e102c23e5c7dc85ee",
+    "size": 157309165
+  },
+  "wardens": {
+    "file": "Wardens-of-the-Reach-Dev12.html",
+    "sha256": "cb7ee4cb3a95ebf04044bae3fdf0c501cce1838283374d51f917fee7237f96ed",
+    "size": 35292954
+  },
+  "banners": {
+    "file": "Banners-of-Balance-Dev10.html",
+    "sha256": "3b73434e3982a26329581a8ceddce8e3681fa2a492f1981cf44220c09504c2ca",
+    "size": 39864050
+  },
+  "sigils": {
+    "file": "Sigils-of-Balance-v3.0.0-Dev11.html",
+    "sha256": "9b3efa03aa705fddff8f3c14ab109b001d099b0f8df4aaa02eab5cf61f5c1450",
+    "size": 169663895
+  },
+  "puzzles": {
+    "file": "Righteousness-and-Puzzles-Dev20.html",
+    "sha256": "4ba82faacb09d13ca1d5c3a77009c7df2770c6e5863e1669e0ee4f577b8d84d1",
+    "size": 40255233
+  },
+  "arrowfall": {
+    "file": "Arrowfall-Dev12.html",
+    "sha256": "2f6471f677cecd1b38e6defa100fca6a27e5e9329d30822d269307fef81a955d",
+    "size": 20036664
+  },
+  "mercy": {
+    "file": "Mercy-on-the-Wire-Dev3.html",
+    "sha256": "0c818b52122e162f96a4f0c44362d1579e1aa9b3385c2c0d13f4271b5209c1a4",
+    "size": 8830600
+  },
+  "dink": {
+    "file": "Dink-Rush-Dev13-The-Living-Court.html",
+    "sha256": "7b1a00e5afff1c14fa38199c8ebb1a17979d08280463c8a0de8179a3728a98fa",
+    "size": 11179908
+  },
+  "beastwardens": {
+    "file": "Beastwardens-Dev2.html",
+    "sha256": "c121733321f6216be3ec883835c1546449997c964112df2a8e1a34eca34901c8",
+    "size": 2288548
+  },
+  "wardens-pc": {
+    "file": "Wardens-of-the-Reach-Dev12-PC.html",
+    "sha256": "05ebe2510fbb80615c4271cae1061b248480ad14f1f5f46d39f6eecea9ad9415",
+    "size": 35306707
+  }
+}
